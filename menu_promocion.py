@@ -1,6 +1,6 @@
 # ====================================================================
 # Nombre del estudiante: Laura Guzman Soto
-# Grupo:
+# Grupo: 326
 # Programa: Ingeniería de Sistemas
 # Curso: Fundamentos de Programación (Código 213022)
 # Fase 5 - Evaluación Final POA
